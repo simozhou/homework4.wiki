@@ -1,0 +1,15 @@
+# Homework no 4.
+
+> **“The best way to reach any destination is with a good *map*.”, Anonymous**
+
+#### Nevertheless many have been the obstacles of this journey, we eventually made it out, on **the other side** (quote). We tried to take the best from any source we've been peeking into, late-night-illuminations that turned into sloppy algorithms 🤓, and brain-stormings, beer, laughter and all. 
+### About
+The three problems are well explained and presented both in the [Readme]() and in the [Table of Contents](). 
+### Table of contents
+
+___
+
+- [Simple Equivalent words]()
+- [Generalized Equivalent words]()
+- [**4x** pebble-nucleotide-something-game]()
+- [Sources]()
