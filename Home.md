@@ -4,7 +4,7 @@
 
 #### Nevertheless many have been the obstacles of this journey, we eventually made it out, on **the other side** (quote). We tried to take the best from any source we've been peeking into, late-night-illuminations that turned into sloppy algorithms 🤓, and brain-stormings, beer, laughter and all. 
 ### About
-The three problems are well explained and presented both in the [Readme](https://github.com/simozhou/homework4/blob/master/README.md) and in the [Table of Contents](). 
+The three problems are well explained and presented both in the [Readme](https://github.com/simozhou/homework4/blob/master/README.md) and in the [Table of Contents](https://github.com/simozhou/homework4/wiki#table-of-contents). 
 ### Table of contents
 
 ___
