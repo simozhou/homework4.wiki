@@ -10,6 +10,6 @@ The three problems are well explained and presented both in the [Readme](https:/
 ___
 
 - [Simple Equivalent words](https://github.com/simozhou/homework4/wiki/Simple-Equivalent-Words)
-- [Generalized Equivalent words]()
+- [Generalized Equivalent words](https://github.com/simozhou/homework4/wiki/Generalized-Equivalent-words)
 - [NucleoPebble]()
 - [Sources]()
