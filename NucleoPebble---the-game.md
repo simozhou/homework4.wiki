@@ -1,4 +1,4 @@
-## How to use that game
+## How to play this game
 The game has some problems running with the IDLE, the best gaming experience is on the **command line**.
 - Open your terminal/command/whatever and type:
 
