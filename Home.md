@@ -11,5 +11,5 @@ ___
 
 - [Simple Equivalent words](https://github.com/simozhou/homework4/wiki/Simple-Equivalent-Words)
 - [Generalized Equivalent words]()
-- [**4x** pebble-nucleotide-something-game]()
+- [NucleoPebble]()
 - [Sources]()
