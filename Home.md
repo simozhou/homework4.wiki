@@ -1,4 +1,3 @@
-# Homework no 4.
 
 > **“The best way to reach any destination is with a good *map*.”, Anonymous**
 
