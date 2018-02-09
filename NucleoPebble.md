@@ -20,7 +20,7 @@ The first thing we did is of course *playing*! Hoping to find some patterns, we 
 
 We tried probably any kind of summation or arithmetic operation possible with those 4 piles, but yet nothing was giving a valuable outcome. 
 
-The only pattern we were able to find was in conditions of the kind (0,0,a,b) a fatal state is that of thee kind (a + b)%3 is 0, only when both a and b are big enough not have a trivial resolution (a,b in {1,2}). We strongly believed in this path, and we tried to pursue our research for other kind of positions. We encountered some very controversial examples that crushed our idea 💔. (0,1,2,2) was one of the mean ones.
+The only pattern we were able to find was in conditions of the kind (0,0,a,b) a fatal state is that of the kind (a + b)%3 is 0, only when both a and b are big enough not have a trivial resolution (a,b in {1,2}). We strongly believed in this path, and we tried to pursue our research for other kind of positions. We encountered some very controversial examples that crushed our idea 💔. (0,1,2,2) was one of the mean ones.
 
 > 北叟失马 - běi sǒu shī mǎ - To find blessing in disguise.
 
