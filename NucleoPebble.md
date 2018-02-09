@@ -11,7 +11,7 @@ Two players play the following game with a nucleotide sequence of length n = nA 
 ## The problem (#bigdeal):
 The #bigdeal of this challenge is, rather than a mechanical/technical programming problem, a theoretical brain teaser: *to find a winning strategy for this game*. Once this problem is solved, all is left is teaching thee machine how to always win.
 
-The solution is working for any nA, nT, nC, nG, and it's based on the [octal games](https://en.wikipedia.org/wiki/Octal_game) theory. Rather than the actual solution, I believe what is worth metioning in this wiki is the **process** of building up theories and see them crumble down every time, leaving space to new ones.
+The solution is working for any nA, nT, nC, nG, and it's based on the [octal games](https://en.wikipedia.org/wiki/Octal_game) theory. Rather than the actual solution, I believe what is worth mentioning in this wiki is the **process** of building up theories and see them crumble down every time, leaving space to new ones.
 
 **Important caveat**: before diving into the process which lead us to the solution, we need to make some assumptions. When considering a game, any analisys is exerted provided that *both players play optimally*. In the actual game probably this condition won't hold (I'm sorry, but it's **you** who's not playing optimally 😅). 
  
