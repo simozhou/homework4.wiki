@@ -5,7 +5,7 @@ Find a path between two words having the same length modifying just a letter for
 Main goal: write an algorithm taking two words (v,z) as an input and returning a legal path from v to z.
 ***
  ## The theory behind:
-The theory behind this algorithm is exactly equal to the [Equivalent Words](https://github.com/simozhou/homework4/wiki/Generalized-Equivalent-words) engine. In both cases we exploit  properties of graphs which let us store and query our data very efficiently. The time expensive part of this algorithm is the actual storage of all the words in their respective buckets (if you don't undestand what I'm saying check out [this]()) which has a worst case of **O((2s+1)n)** where **n** is the number of words in the dictionary and s is the average length of the words in the dictionary. 
+The theory behind this algorithm is exactly equal to the [Equivalent Words](https://github.com/simozhou/homework4/wiki/Generalized-Equivalent-words) engine. In both cases we exploit  properties of graphs which let us store and query our data very efficiently. The time expensive part of this algorithm is the actual storage of all the words in their respective buckets (if you don't undestand what I'm saying check out [this](https://github.com/simozhou/homework4/wiki/Generalized-Equivalent-words#our-time-isrunning-out---a-bucket-full-of-words-)) which has a worst case of **O((2s+1)n)** where **n** is the number of words in the dictionary and s is the average length of the words in the dictionary. 
 
 This is actually the best solution we were able to find to optimize the buiding of dictionary *graph*.
 
