@@ -13,7 +13,7 @@ The #bigdeal of this challenge is, rather than a mechanical/technical programmin
 
 The solution is working for any nA, nT, nC, nG, and it's based on the [octal games](https://en.wikipedia.org/wiki/Octal_game) theory. Rather than the actual solution, I believe what is worth mentioning in this wiki is the **process** of building up theories and see them crumble down every time, leaving space to new ones.
 
-**Important caveat**: before diving into the process which lead us to the solution, we need to make some assumptions. When considering a game, any analisys is exerted provided that *both players play optimally*. In the actual game probably this condition won't hold (I'm sorry, but it's **you** who's not playing optimally 😅). 
+**Important caveat**: before diving into the process which lead us to the solution, we need to make some assumptions. When considering a game, any analysis is exerted provided that *both players play optimally*. In the actual game probably this condition won't hold (I'm sorry, but it's **you** who's not playing optimally 😅). 
  
 ### 1. Brute-forcing 
 The first thing we did is of course *playing*! Hoping to find some patterns, we started playing, and playing... an enormous amount of games. At some point we reached to the conclusion that some games were **FATAL**. By fatal we mean that the current player has no control on the outcome of the game: whatever move he makes, the other player has a winning strategy. We inductively looked for all the possible fatal game states, but stopped at (4,4,4,4). At this point, we thought, "we have enough data to look for a pattern based on this specific property" (fools 🙈).
@@ -27,7 +27,15 @@ The only pattern we were able to find was in conditions of the kind (0,0,a,b) a 
 Sometimes, the path that seems the worst is the one that will take you home safe. But we would've found this by thee end of our journey.
 
 ### 2. Nims and nimbers
+In that specific moment, we were a little upset about how every single hypothesis was turning into a backdoor for the starting point. We tried with Google, our old know-it-all friend. And what we found was [Nim](https://en.wikipedia.org/wiki/Nim); as we somewhat felt, someone was actually studying this kind of games before us. 
 
+Nim gave us great insigths into game theory, a branch of mathematics studying games and their properties. In particular, we were hoping to find a strategy by applying the theorems of Nim on this game in particular. So we dived into the beautiful [Ferguson's combinatorial game theory lecture notes](https://www.math.ucla.edu/~tom/Game_Theory/comb.pdf), that guided us into the Sprague-Grundy Theorem and Nimbers. We tried to build up a theory on this, but it still was a failure. There was ALWAYS this little element of *perturbation* in our calculations.
+
+At the same time, we were learning more and more about Nims, and we found out that our game was very close to a normal play single-heap subtraction game; we could've imagine out four heaps (A,T,C,G) as a single big heap. The ony element of perturbation in this was the artificial *ending condition*; cases of the kind (0,0,0,n) were losing. We noted a peculiarity: that (0,0,0) part of the ending condition was exactly the ending condition of a normal play Nim! A new road was open for us.
+
+The idea was to take all the combinations of the heaps (4 take 3) and for each case calculate what was the winning move to make in order to leave three empty heaps. 
+
+We eventually found out that it was not working, because this kind of calculations doesn't include the fact that, when the other player is moving in the heaps which is left out of the three, it is a *zero move*, which break up the game basically. Later other **bugs** were found in this approach.
 
 
 ### 3. The solution
