@@ -50,7 +50,7 @@ For roughly two weeks no one actually answered, not even for a question or a cla
 He found a solution. Link [here](https://math.stackexchange.com/questions/2589081/index-k-nim-variant-is-it-still-a-nim) (it's also in our [Sources](https://github.com/simozhou/homework4/wiki/Sources) page).
 
 #### 3.1 The brief explanation (okay, the proof it's totally a TLDR) 🦆
-Guess what? The main idea was our first idea; sum(heaps)%3 is 0 ---> *FATAL*. 
+Guess what? The winning theory was our first idea; sum(heaps)%3 is 0 ---> *FATAL*. 
 
 Crazy uh? So why we didn't get there at day 1? Because there are some **perturbations** in this analysis. Before some specific heap sizes the rules are kinda fuzzy, and the theory stabilizes only when there are at least two heaps with size 5. So what he's been doing is finding the element of perturbation in this small-sizes set and isolate them. 
 
