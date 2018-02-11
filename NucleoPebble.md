@@ -9,7 +9,7 @@ The game has some problems running with the IDLE, the best gaming experience is 
 Two players play the following game with a nucleotide sequence of length n = nA + nT + nC + nG, where nA, nT, nC and nG are the number of A,T,C and G in the sequence. At every turn a player may delete either one or two nucleotides from the sequence. The player who is left with a uni-nucleotide sequence of an arbitrary length (i.e., the sequence containing only one of 4 possible nucleotides) loses.
 
 ## The problem (#bigdeal):
-The #bigdeal of this challenge is, rather than a mechanical/technical programming problem, a theoretical brain teaser: *to find a winning strategy for this game*. Once this problem is solved, all is left is teaching thee machine how to always win.
+The #bigdeal of this challenge is, rather than a mechanical/technical programming problem, a theoretical brain teaser: *to find a winning strategy for this game*. Once this problem is solved, all is left is teaching the machine how to always win.
 
 The solution is working for any nA, nT, nC, nG, and it's based on the [octal games](https://en.wikipedia.org/wiki/Octal_game) theory. Rather than the actual solution, I believe what is worth mentioning in this wiki is the **process** of building up theories and see them crumble down every time, leaving space to new ones.
 
@@ -24,7 +24,7 @@ The only pattern we were able to find was in conditions of the kind (0,0,a,b) a 
 
 > 北叟失马 - běi sǒu shī mǎ - To find blessing in disguise.
 
-Sometimes, the path that seems the worst is the one that will take you home safe. But we would've found this by thee end of our journey.
+Sometimes, the path that seems the worst is the one that will take you home safe. But we would've found this by the end of our journey.
 
 ### 2. Nims and nimbers
 In that specific moment, we were a little upset about how every single hypothesis was turning into a backdoor for the starting point. We tried with Google, our old know-it-all friend. And what we found was [Nim](https://en.wikipedia.org/wiki/Nim); as we somewhat felt, someone was actually studying this kind of games before us. 
@@ -39,3 +39,20 @@ We eventually found out that it was not working, because this kind of calculatio
 
 
 ### 3. The solution
+> Ei fu. Siccome immobile, / dato il mortal sospiro, / stette la spoglia immemore / Orba di tanto spiro, [...] - A. Manzoni, *Il cinque maggio*
+
+We were out of ideas. So we asked someone else. Forums about mathematics are always full of brilliant people, beautiful brains which let others get a taste of their knowledge and understanding of world. They're just mathematicians, and they live their community in a surprisingly deep way. 
+
+So we asked them.
+
+For roughly two weeks no one actually answered, not even for a question or a clarification. Then something happened!
+
+He found a solution. Link [here](https://math.stackexchange.com/questions/2589081/index-k-nim-variant-is-it-still-a-nim) (it's also in our [Sources](https://github.com/simozhou/homework4/wiki/Sources) page).
+
+#### 3.1 The brief explanation (okay, the proof it's totally a TLDR) 🦆
+Guess what? The main idea was our first idea; sum(heaps)%3 is 0 ---> *FATAL*. 
+
+Crazy uh? So why we didn't get there at day 1? Because there are some **perturbations** in this analysis. Before some specific heap sizes the rules are kinda fuzzy, and the theory stabilizes only when there are at least two heaps with size 5. So what he's been doing is finding the element of perturbation in this small-sizes set and isolate them. 
+
+By doing so, the algorithm to be written is as easy as it gets.
+
