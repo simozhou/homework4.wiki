@@ -1,1 +1,1 @@
-:it: :cameroon: :cn: -- can't sit w\ us.
+:u5408: more :it: than :cameroon: meets :cn: the 👁  
