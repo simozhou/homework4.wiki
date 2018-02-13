@@ -37,6 +37,8 @@ Swarming around the internet, we had an idea. Two words with edit distance scori
 
 Those generators could be seen as labels for our **buckets**: by creating the generators of each word in the dictionary (respectively, n*(2|s|+1) n=# words in the dict, |s|= avg words length) we check if there is already a bucket with that label: if so, the word is added to the pre-existing bucket(s). Otherwise, a new labeled bucket is created, ready to accept new words inside. 
 
+![](https://github.com/simozhou/homework4/blob/master/misc/buckets.png)
+
 After this work of association and separation, the biggest part is done, we simply have to feed combinations of (bucket taken 2) of each bucket to the graph, so that he can generate all the edges and so on.
 
 #### The best part of it? Keeping it ready for when you need it!
