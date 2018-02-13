@@ -14,7 +14,7 @@ At each iteration of its main loop, A* needs to determine which of its partial p
 
 where n is the last node on the path, g(n) is the cost of the path from the start node to n, and h(n) is a heuristic that estimates the cost of the cheapest path from n to the goal. The heuristic is problem-specific. For the algorithm to find the actual shortest path, the heuristic function must be admissible, meaning that it never overestimates the actual cost to get to the nearest goal node.
 
-A **heuristic**, for our purposes, can be considered an approximation of the distance between the present node and the target. It doesn't really gives a **fool-proof** score, but something that works in most of the cases!
+A **heuristic**, for our purposes, can be considered an approximation of the distance between the present node and the target. It doesn't really give a **fool-proof** score, but something that works in most of the cases!
 
 Again, the core of this algorithm is not in the search itself, but in the management of the **perturbation** rising from the approximation.  
 
