@@ -1,8 +1,9 @@
 ## How to play this game
 The game has some problems running with the IDLE, the best gaming experience is on the **command line**.
-- Open your terminal/command/whatever and type:
-
-`python nucleoPebble.py`
+- make sure python is on your PATH
+- Open your terminal/command/whatever
+- enter the directory where your file `nucleopebble.py` is stored
+- type: `python nucleoPebble.py`
 - Enjoy!
 
 ## Game explanation:
