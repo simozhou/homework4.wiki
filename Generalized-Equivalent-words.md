@@ -27,9 +27,19 @@ By making some simple calculations, and by considering as *n* the number of word
 #### 2. Naive with a twist - Spark(ing) up the game with distributed computing!
 When you have to move to a new home 🏡 , the thing you take with you are *many*. It would take an insane amount of time to do this all by your own, that's why you call a bunch of friends to help you out! This is how distributed computing works. We found a [paper](https://github.com/simozhou/homework4/blob/master/misc/edit_distance.pdf) suggesting an interesting MapReduce approach to this problem. The main idea was to divide the work by associating keys representing pairs of words (for example : all words starting with 'ma' and 'lu' were inside a single set), and each calculator would have a distinct set which would dinamically collect all edit comparisons and stores them for successive uses within this restricted collection.
 
-We used [Databricks]() and [Apache Spark]() to implement this strategy.
+We used [Databricks](https://databricks.com/) and [Apache Spark](https://spark.apache.org/) to implement this strategy.
 
 This approach was super nice, drastically reducing the actual time spent on comparing all the words. But there's a *no-no*. The ones who wrote the paper were assuming that you had to provide the machine with a list of pairs of words. And this had an inimmaginable big computational cost. So this idea was quickly trashed too. 🗑 
 
 A completely new approach was needed.
 ### Our time is...running out! - a bucket full of words! 🍃 
+Swarming around the internet, we had an idea. Two words with edit distance scoring 1 have only one letter that differs. They both share a "common ancestor" or a "common generator" (whatever floats your boat, man!) which is a pseudo-word having that "specificity factor letter" substituted by a placeholder; every letter can be good in it, as long as the word generated is within the dictionary.
+
+Those generators could be seen as labels for our **buckets**: by creating the generators of each word in the dictionary (respectively, n*(2|s|+1) n=# words in the dict, |s|= avg words length) we check if there is already a bucket with that label: if so, the word is added to the pre-existing bucket(s). Otherwise, a new labeled bucket is created, ready to accept new words inside. 
+
+After this work of association and separation, the biggest part is done, we simply have to feed combinations of (bucket taken 2) of each bucket to the graph, so that he can generate all the edges and so on.
+
+#### The best part of it? Keeping it ready for when you need it!
+**Pickling** in python is the act of *serializing* an object into a binary file, so the next time that you `load` it into a script, it will be ready as a python object, without any data manipulation required. 
+
+The time spent to build our graph is roughly 15 seconds - let's be honest, not really a long time for 350k words to compare and connect - but it's quite much for when you're waiting for your script to run 🤓.  By pickling the graph, the time spent is a matter of *fractions of seconds*. **Much better, uh?**
